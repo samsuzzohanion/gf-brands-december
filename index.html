@@ -179,12 +179,14 @@
       <a class="item s" href="stories.html#chapter"><span class="t">Chap</span><span class="d">"Chapter I" &mdash; the stamp</span></a>
     </div>
     <div class="day" data-d="2026-12-23">
-      <div class="dn"><b>23</b><span class="pin">Festivus</span></div>
-      <a class="item s" href="stories.html#c02"><span class="t">2</span><span class="d">Red Blend, again</span></a>
-      <a class="item s" href="stories.html#grievance"><span class="t">Griev</span><span class="d">The Airing of Grievances, question box open</span></a>
-      <a class="item k" href="stories.html#repost"><span class="t">Repost</span><span class="d">Whatever came in</span></a>
+      <div class="dn"><b>23</b></div>
+      <a class="reel" href="day23.html"><span class="tag">Extra Reel</span><span class="ti">Floating Holder</span><span class="su">Plus a doorstep hug video</span></a>
+      <a class="capbtn" href="day23.html#caption">Caption &amp; video &rarr;</a>
+      <a class="item k" href="day23.html#post"><span class="t">Post</span><span class="d">Well carried &middot; feed image + caption</span></a>
+      <a class="item k" href="day23.html#video2"><span class="t">Vid 2</span><span class="d">Doorstep hug &middot; caption</span></a>
+      <a class="item s" href="day23.html#card"><span class="t">2</span><span class="d">2 days to Christmas &middot; ribbon story + text</span></a>
     </div>
-    <div class="day" data-d="2026-12-24">
+<div class="day" data-d="2026-12-24">
       <div class="dn"><b>24</b><span class="pin">Christmas Eve</span></div>
       <a class="reel" href="r08.html"><span class="tag">Reel 08</span><span class="ti">Looks Like / Hits Like</span><span class="su">Apple Sour</span></a>
       <a class="item s" href="stories.html#c01"><span class="t">1</span><span class="d">Countdown closes &mdash; the whole range</span></a>
@@ -333,6 +335,8 @@
   window.addEventListener('scroll',spy,{passive:true});
   spy();
 
+  // Past days turn light green
+  (function(){ var n=new Date(),k=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2); document.querySelectorAll('.day[data-d]').forEach(function(d){ if(d.dataset.d>='2026-12-12' && d.dataset.d<k && !d.classList.contains('out')) d.classList.add('past'); }); })();
   // Mark the real today, recomputed every time the page is opened
   (function(){
     function pad(n){ return (n<10?'0':'')+n; }
