@@ -7,7 +7,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-</head>
+<style id="spot">
+.sp{margin:22px 0;padding:22px;border-radius:18px;background:linear-gradient(180deg,#1f3a2a 0%,#121212 55%);color:#fff;font-family:Inter,system-ui,sans-serif}
+.sp-h{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#b3b3b3}
+.sp-h i{display:inline-flex;gap:2px;align-items:flex-end;height:14px}
+.sp-h i b{width:3px;background:#1ed760;border-radius:2px;animation:spb 1s ease-in-out infinite}
+.sp-h i b:nth-child(1){height:6px}.sp-h i b:nth-child(2){height:14px;animation-delay:.2s}.sp-h i b:nth-child(3){height:9px;animation-delay:.4s}
+@keyframes spb{50%{transform:scaleY(.35)}}
+.sp-t{font-size:26px;font-weight:800;margin:10px 0 14px}
+.sp-r{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.06);margin-top:8px}
+.sp-r:first-of-type{background:rgba(255,255,255,.12)}
+.sp-n{width:18px;text-align:center;color:#b3b3b3;font-size:15px}
+.sp-a{width:56px;height:56px;border-radius:6px;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.sp-m{flex:1;min-width:0}
+.sp-s{font-size:17px;font-weight:700;color:#1ed760;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-ar{font-size:14px;color:#b3b3b3;margin-top:2px}
+.sp-d{color:#b3b3b3;font-size:14px;font-variant-numeric:tabular-nums}
+.sp-p{width:40px;height:40px;border-radius:50%;background:#1ed760;display:flex;align-items:center;justify-content:center;flex:none}
+.sp-p:after{content:"";border-left:13px solid #000;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.sp-bar{height:4px;border-radius:2px;background:#4d4d4d;margin-top:16px}.sp-bar b{display:block;width:34%;height:100%;border-radius:2px;background:#1ed760}
+.sp-f{font-size:13px;color:#b3b3b3;margin-top:12px}
+</style></head>
 <body>
 <nav class="nav"><div class="wrap"><a class="brandmark" href="index.html">&larr;&nbsp;&nbsp;December calendar</a><a class="n" href="stories.html">Stories</a></div></nav>
 <main class="wrap narrow">
@@ -28,12 +48,7 @@
 
 <span class="tags">#goodfuckingwines #winelover #homedecor #christmasgifts #giftideas</span></div>
 
-  <div style="margin:22px 0;padding:20px 22px;border-radius:14px;background:#14161f;color:#fff">
-    <div class="mono" style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.65">&#9835; Music for the video &nbsp;&#183;&nbsp; add one of these in Instagram</div>
-    <div style="margin-top:14px;padding:14px 16px;border-radius:10px;background:#c8f04a;color:#14161f"><div class="mono" style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:600">Song 1</div><div style="font-size:22px;font-weight:600;margin-top:2px">All I Want For Christmas Is You (Extended Christmas Mix)</div><div style="margin-top:2px">Mariah Carey &nbsp;&#183;&nbsp; 4:30</div></div>
-    <div style="margin-top:10px;padding:14px 16px;border-radius:10px;background:#c8f04a;color:#14161f"><div class="mono" style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:600">Song 2</div><div style="font-size:22px;font-weight:600;margin-top:2px">Little December Things</div><div style="margin-top:2px">Peaceful Reveries &nbsp;&#183;&nbsp; 2:47</div></div>
-    <div class="small" style="margin-top:10px;opacity:.7">If one is missing in your library, search &ldquo;Italian&rdquo; or &ldquo;Italian cafe&rdquo; and pick a soft instrumental.</div>
-  </div>
+  <div class="sp"><div class="sp-h"><i><b></b><b></b><b></b></i>Music for this video &middot; add in Instagram</div><div class="sp-t">Reel 1 &middot; floating bottle holder</div><div class="sp-r"><div class="sp-n">1</div><div class="sp-a" style="background:radial-gradient(circle at 50% 40%,#d8232a 0 45%,#0f5a2c 46% 100%)"></div><div class="sp-m"><div class="sp-s">All I Want For Christmas Is You (Extended Christmas Mix)</div><div class="sp-ar">Mariah Carey</div></div><div class="sp-d">4:30</div><div class="sp-p"></div></div><div class="sp-r"><div class="sp-n">2</div><div class="sp-a" style="background:linear-gradient(135deg,#c9a35a,#2f5a3a)"></div><div class="sp-m"><div class="sp-s">Little December Things</div><div class="sp-ar">Peaceful Reveries</div></div><div class="sp-d">2:47</div><div class="sp-p"></div></div><div class="sp-bar"><b></b></div><div class="sp-f">Search the exact song name in Instagram&rsquo;s music library.</div></div>
 
   <h3 id="post">3 &#183; The feed post</h3>
   <p class="lede">Goes out today as a single image.</p>
@@ -51,17 +66,17 @@
 
   <h3 id="video2">4 &#183; Video 2, the doorstep hug</h3>
   <div class="post">
-    <video src="reel-23b-1080.mp4" controls playsinline preload="metadata"></video>
+    <video src="reel-23b-1080.mp4?v=2" controls playsinline preload="metadata"></video>
     <div>
-      <a class="dlbtn" href="reel-23b-1080.mp4" download>Download &darr;</a>
-      <p class="small" style="margin-top:12px">1080&times;1920 &nbsp;&#183;&nbsp; 30fps &nbsp;&#183;&nbsp; 6 seconds &nbsp;&#183;&nbsp; H.264 MP4 &nbsp;&#183;&nbsp; 3.4&nbsp;MB</p>
+      <a class="dlbtn" href="reel-23b-1080.mp4?v=2" download>Download &darr;</a>
+      <p class="small" style="margin-top:12px">1080&times;1920 &nbsp;&#183;&nbsp; 30fps &nbsp;&#183;&nbsp; 15 seconds &nbsp;&#183;&nbsp; H.264 MP4 &nbsp;&#183;&nbsp; 4.7&nbsp;MB</p>
     </div>
   </div>
   <h4>Video 2 caption</h4>
   <div class="copy" data-copy="self">Nobody has ever opened the door and said "oh no, you brought wine." So, what do you want me to bring for Christmas? (Wrong answers only: socks.)
 
 <span class="tags">#goodfuckingwines #christmaswine #semisweetred #giftwine #holidays</span></div>
-  <p class="small">Keep this one soft and quiet, or use one of the two songs above.</p>
+  <div class="sp"><div class="sp-h"><i><b></b><b></b><b></b></i>Music for this video &middot; add in Instagram</div><div class="sp-t">Reel 2 &middot; the doorstep hug</div><div class="sp-r"><div class="sp-n">1</div><div class="sp-a" style="background:linear-gradient(135deg,#7a2e1d,#e0a35a)"></div><div class="sp-m"><div class="sp-s">Infinitamente</div><div class="sp-ar">Italian Atmosphere</div></div><div class="sp-d">3:17</div><div class="sp-p"></div></div><div class="sp-r"><div class="sp-n">2</div><div class="sp-a" style="background:linear-gradient(135deg,#8a3b12,#d99a3c)"></div><div class="sp-m"><div class="sp-s">It&rsquo;s Been a Long, Long Time</div><div class="sp-ar">Mariachi Sol de Mexico de Jose Hernandez</div></div><div class="sp-d">2:33</div><div class="sp-p"></div></div><div class="sp-bar"><b></b></div><div class="sp-f">Search the exact song name in Instagram&rsquo;s music library.</div></div>
 
   <h3 id="card">5 &#183; The Story, 2 days to Christmas</h3>
   <p class="lede">Use the image as supplied and type this as the story text.</p>
